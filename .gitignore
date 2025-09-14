@@ -1,0 +1,6 @@
+.env
+*.wav
+*.txt
+*.md
+venv/
+models/
